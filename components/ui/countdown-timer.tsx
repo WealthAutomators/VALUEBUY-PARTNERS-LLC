@@ -22,9 +22,10 @@ function calculateTimeLeft(endTime: string) {
 }
 
 export function CountdownTimer({ endTime, className }: CountdownTimerProps) {
-  const [timeLeft, setTimeLeft] = useState(() => calculateTimeLeft(endTime));
+  const [timeLeft, setTimeLeft] = useState(() => calculateTimeLeft(new Date(0).toISOString()));
 
   useEffect(() => {
+    setTimeLeft(calculateTimeLeft(endTime));
     const interval = setInterval(() => setTimeLeft(calculateTimeLeft(endTime)), 1000);
     return () => clearInterval(interval);
   }, [endTime]);
@@ -41,7 +42,7 @@ export function CountdownTimer({ endTime, className }: CountdownTimerProps) {
             <span className="flex h-10 w-10 items-center justify-center rounded-md bg-primary text-sm font-semibold text-white">
               {pad(unit.value)}
             </span>
-            <span className="mt-1 text-[10px] uppercase tracking-wider text-muted-foreground">
+            <span className="mt-1 text-[10px] font-semibold uppercase tracking-wider text-white">
               {unit.label}
             </span>
           </div>
