@@ -69,7 +69,7 @@ export const testimonials: Testimonial[] = [
     name: "Lisa D.",
     rating: 5,
     text: "The HD Video Baby Monitor feels well made and looks even better in person. Two-way audio, temperature sensor — every detail works the way it should.",
-    location: "West Chicago, IL",
+    location: "Austin, TX",
   },
   {
     id: "11",
