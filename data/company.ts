@@ -4,13 +4,6 @@ export const company = {
   description:
     "VALUEBUY PARTNERS LLC is your trusted online marketplace for electronics, home essentials, beauty, toys, sports gear, and more — all at prices that make sense for families.",
   email: "valuebuypartnersllc1@gmail.com",
-  address: {
-    street: "4N237 DORAL DR",
-    city: "WEST CHICAGO",
-    state: "IL",
-    zip: "",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/valuebuypartnersllc",
     facebook: "https://facebook.com/valuebuypartnersllc",
