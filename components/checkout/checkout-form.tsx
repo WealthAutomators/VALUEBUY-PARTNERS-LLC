@@ -45,10 +45,7 @@ export function CheckoutForm() {
             <div className="flex items-center gap-2 text-sm text-red-700">
               <AlertCircle className="h-4 w-4 shrink-0" />
               <p>
-                <span className="font-semibold">ERROR:</span> Please sign in first.{" "}
-                <Link href="/profile" className="font-medium underline underline-offset-2">
-                  Log in
-                </Link>
+                <span className="font-semibold">Orders unavailable:</span> Our store is currently undergoing maintenance, so online orders cannot be placed right now. Please check back soon.
               </p>
             </div>
           </Container>
